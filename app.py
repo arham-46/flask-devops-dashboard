@@ -8,7 +8,7 @@ def home():
     <!DOCTYPE html>
     <html>
     <head>
-        <title>DevOps Dashboard</title>
+        <title>cicd Dashboard</title>
         <style>
             body {
                 font-family: Arial;
